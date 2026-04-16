@@ -1,0 +1,16 @@
+# ═══════════════════════════════════════════════════════════════
+# F1 Data Hub — requirements.txt
+# # ═══════════════════════════════════════════════════════════════
+# Installation : pip install -r requirements.txt
+# Python recommandé : 3.11+
+
+# ── Interface & visualisation ────────────────────────────────
+streamlit>=1.35.0
+plotly>=5.20.0
+pandas>=2.0.0
+numpy>=1.26.0
+psycopg2-binary>=2.9.0
+sqlalchemy>=2.0.0
+requests>=2.31.0
+scikit-learn>=1.4.0
+fastf1>=3.3.0
